@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sounak 👋
 
-<!--
-**LittleBoy9/LittleBoy9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer at Vitra.ai  
+Passionate about building developer tools and UI components.
 
-Here are some ideas to get you started:
+## 🚀 What I Build
+- Developer productivity tools
+- VS Code extensions
+- UI libraries
+- Open-source utilities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tech Stack
+TypeScript • React • Node.js • Tailwind • AWS
+
+## 🔧 Featured Projects
+- rgb-curve – RGB curve editor like Lightroom
+- log-highliter – VSCode extension for colored logs
+- smart-masonry-grid – smart responsive layout engine
+
+## 🌐 Links
+Website: https://sounakdas.in  
+GitHub: https://github.com/LittleBoy9
+
+## 📊 GitHub Stats

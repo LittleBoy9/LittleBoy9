@@ -22,7 +22,13 @@
 <h2 align="center">Tech stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,tailwind,aws,html,css,python,java,vscode&perline=11" alt="TypeScript, JavaScript, React, Node.js, Tailwind CSS, AWS, HTML, CSS, Python, Java, VS Code">
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,python,java,kotlin,html,css,react,nextjs,nodejs,express,tailwind,vite,tauri,astro,postgres,mongodb,docker,aws,vscode&perline=11" alt="TypeScript, JavaScript, Rust, Python, Java, Kotlin, HTML, CSS, React, Next.js, Node.js, Express, Tailwind CSS, Vite, Tauri, Astro, PostgreSQL, MongoDB, Docker, AWS, VS Code">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-24292f?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP: Model Context Protocol">
+  <img src="https://img.shields.io/badge/Agentic_AI-AI_agents-6e40c9?style=for-the-badge" alt="Agentic AI: AI agents">
+  <img src="https://img.shields.io/badge/Claude-LLM_apps-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude: LLM apps">
 </p>
 
 <h2 align="center">Featured projects</h2>

@@ -35,11 +35,11 @@
 
 | Project | What it is |
 | --- | --- |
-| [**codeglass**](https://github.com/LittleBoy9/codeglass) | VS Code extension: zoomable codebase map and step-by-step code flow diagrams for TypeScript/JavaScript. NestJS-aware, works with any AI or offline. |
+| [**codeglass**](https://github.com/LittleBoy9/codeglass) | VS Code extension: zoomable codebase map, call graphs and step-by-step code flow diagrams for TypeScript, JavaScript, Python, Java, C#, Go, Rust, PHP and more. Gives Claude Code and other AI agents a map of your code over MCP (22% lower cost in a Claude Code test). NestJS-aware, works with any AI or offline. [Marketplace](https://marketplace.visualstudio.com/items?itemName=littleboy.codeglass) · [Website](https://littleboy9.github.io/codeglass/) |
 | [**InfraLens**](https://github.com/LittleBoy9/InfraLens) | Turns Terraform/OpenTofu, Docker Compose, Kubernetes, Helm, CloudFormation and GitHub Actions into interactive architecture diagrams, entirely in the browser. [Try it](https://littleboy9.github.io/InfraLens/) |
 | [**rgb-curve**](https://github.com/LittleBoy9/rgb-curve) | Fast, lightweight RGB curve editor component for React, like Lightroom/Premiere Pro color grading. |
 | [**smart-masonry-grid**](https://github.com/LittleBoy9/smart-masonry-grid) | Smart responsive masonry layout engine. |
-| [**log-highliter**](https://github.com/LittleBoy9/log-highliter) | VS Code extension for colored logs. |
+| [**log-highliter**](https://github.com/LittleBoy9/log-highliter) | VS Code extension for colored logs. [Marketplace](https://marketplace.visualstudio.com/items?itemName=littleboy.log-highlighter-vscode) |
 | [**logpaint**](https://github.com/LittleBoy9/logpaint) | Configure once, log everywhere: a lightweight colored logger for Node.js. [Docs](https://littleboy9.github.io/logpaint/) |
 | [**git-vision**](https://github.com/LittleBoy9/git-vision) | Zero-config CLI that analyzes Git history to surface risky files, unstable modules, knowledge silos and hidden dependencies. |
 | [**LessScroll**](https://github.com/LittleBoy9/LessScroll) | Open-source Android app that blocks Instagram Reels and YouTube Shorts without blocking DMs. Expo + React Native + Kotlin. |
